@@ -20,3 +20,7 @@ flask run o python app.py
 Cuando ejecutamos el comando de flask run nos la URL
 
 http://127.0.0.1:5000
+
+## Para desactivar la virtualzación ponemos el siguiente comando en la terminal:
+
+deactivate
