@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Proyecto Citas Hospitalarias - UTCh{% endblock %}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}" type="image/png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #1A5D3A;">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="/">
+        <img src="{{ url_for('static', filename='img/logo_utChoco.png') }}" alt="UTCh" width="40" class="me-2">
+        <span class="fw-bold">UTCh | Electiva I</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Marco Referencial</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="/marco_teorico">Teórico</a></li>
+              <li><a class="dropdown-item" href="/marco_conceptual">Conceptual</a></li>
+              <li><a class="dropdown-item" href="/marco_contextual">Contextual</a></li>
+              <li><a class="dropdown-item" href="/marco_legal">Legal</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="/planteamiento">Planteamiento</a></li>
+          <li class="nav-item"><a class="nav-link" href="/objetivos">Objetivos</a></li>
+          <li class="nav-item"><a class="nav-link" href="/justificacion">Justificación</a></li>
+          <li class="nav-item"><a class="nav-link" href="/diseno_metodologico">Metodología</a></li>
+          <li class="nav-item"><a class="nav-link" href="/resultados">Resultados</a></li>
+          <li class="nav-item"><a class="nav-link" href="/cronograma">Cronograma</a></li>
+          <li class="nav-item"><a class="nav-link" href="/conclusiones">Conclusiones</a></li>
+          <li class="nav-item"><a class="nav-link" href="/bibliografia">Bibliografía</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido -->
+  <main class="container my-5 pt-5">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-5 mt-5">
+    <div class="container text-center">
+      <img src="{{ url_for('static', filename='img/logo_utChoco.png') }}" alt="UTCh" width="60" class="mb-3">
+      <p class="mb-1"><strong>Universidad Tecnológica del Chocó “Diego Luis Córdoba”</strong></p>
+      <p class="mb-1">Facultad de Ingeniería | Ingeniería en Telecomunicaciones e Informática</p>
+      <p class="mb-1">Electiva I | Quibdó, Chocó – Colombia | 2025</p>
+      <hr class="bg-white w-50 mx-auto my-3">
+      <p class="small mb-0">Proyecto desarrollado por:<br>
+        <strong>Yesith Asprilla Parra, Erin Santiago Cossio Garrido, Bryan David Parra Cuesta, Josthin Parra Rentería</strong>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+:root {
+  --ut-verde: #1A5D3A;
+  --ut-claro: #E8F5E9;
+  --gris-oscuro: #2D3748;
+  --azul-gov: #005A9E;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #f8f9fa;
+  color: var(--gris-oscuro);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--ut-verde);
+}
+
+.hero-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.section-title {
+  border-bottom: 3px solid var(--ut-verde);
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+footer {
+  font-size: 0.9rem;
+}

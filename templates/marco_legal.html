@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Marco Legal{% endblock %}
+
+{% block content %}
+<div class="row">
+  <div class="col-lg-10 mx-auto">
+    <h2 class="section-title">Marco Legal</h2>
+    <div class="accordion" id="acordeonLegal">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ley1751">
+            Ley 1751 de 2015
+          </button>
+        </h2>
+        <div id="ley1751" class="accordion-collapse collapse show" data-bs-parent="#acordeonLegal">
+          <div class="accordion-body">
+            Garantiza el derecho fundamental a la salud e incorpora principios como la accesibilidad y la oportunidad en la prestación de los servicios de salud.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#res3100">
+            Resolución 3100 de 2019
+          </button>
+        </h2>
+        <div id="res3100" class="accordion-collapse collapse" data-bs-parent="#acordeonLegal">
+          <div class="accordion-body">
+            Establece los procedimientos para la habilitación de servicios y prestadores de salud, buscando mejorar los estándares de calidad y seguridad.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#res1552">
+            Resolución 1552 de 2013
+          </button>
+        </h2>
+        <div id="res1552" class="accordion-collapse collapse" data-bs-parent="#acordeonLegal">
+          <div class="accordion-body">
+            Reglamenta la organización de las agendas de consulta externa, con el propósito de optimizar la atención y el tiempo de respuesta.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ley1438">
+            Ley 1438 de 2011
+          </button>
+        </h2>
+        <div id="ley1438" class="accordion-collapse collapse" data-bs-parent="#acordeonLegal">
+          <div class="accordion-body">
+            Reforma del Sistema General de Seguridad Social en Salud, promoviendo la eficiencia, la equidad y el fortalecimiento de la red pública hospitalaria.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Cronograma{% endblock %}
+
+{% block content %}
+<div class="row">
+  <div class="col-lg-10 mx-auto text-center">
+    <h2 class="section-title">Cronograma de Actividades</h2>
+    <p class="lead">Noviembre - Diciembre 2025</p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        {% for img in get_cronograma_images() %}
+        <img src="{{ url_for('https://app.ganttpro.com/shared/token/899ad111d0c7b294e51f7faa7c0571c01b32185729b3ed10a5adb32946246735/1922499' + img) }}" 
+             class="img-fluid rounded shadow mb-3" 
+             alt="Cronograma {{ loop.index }}">
+        {% endfor %}
+        <p class="text-muted small">Fuente: Elaboración propia en GanttPRO (2025)</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

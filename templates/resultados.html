@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Resultados{% endblock %}
+
+{% block content %}
+<div class="row">
+  <div class="col-lg-10 mx-auto">
+    <h2 class="section-title">Resultados</h2>
+
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <div class="card border-success">
+          <div class="card-body">
+            <h5 class="card-title">Satisfacción Promedio</h5>
+            <h3 class="text-success">3.1 / 5</h3>
+            <p class="card-text">Percepción moderada del servicio.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card border-warning">
+          <div class="card-body">
+            <h5 class="card-title">Tiempo de Espera</h5>
+            <h3 class="text-warning">70%</h3>
+            <p class="card-text">Demoras entre 1 y 7 días.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="mt-5 text-success">Principales Barreras</h4>
+    <ul class="list-group">
+      <li class="list-group-item">Problemas de conexión: <strong>30%</strong></li>
+      <li class="list-group-item">Desconocimiento digital: <strong>25%</strong></li>
+      <li class="list-group-item">Saturación del sistema: <strong>25%</strong></li>
+      <li class="list-group-item">Fallas en la plataforma: <strong>15%</strong></li>
+    </ul>
+
+    <div class="alert alert-success mt-4">
+      <strong>Conclusión:</strong> Existe una relación positiva entre el uso de herramientas tecnológicas y la eficiencia en la gestión de citas.
+    </div>
+  </div>
+</div>
+{% endblock %}
